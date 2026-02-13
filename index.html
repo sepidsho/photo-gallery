@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple optimized image gallery">
+    <title>Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1>My Photography Portfolio</h1>
+        
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Search images (e.g., tree, red)..." aria-label="Search images">
+            
+            <nav id="filters" aria-label="Category filters">
+                <button class="filter-btn active" data-cat="all">All</button>
+                <button class="filter-btn" data-cat="nature">Nature</button>
+                <button class="filter-btn" data-cat="cars">Cars</button>
+                <button class="filter-btn" data-cat="architecture">Architecture</button>
+                <button class="filter-btn" data-cat="animals">Animals</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="gallery-grid" class="gallery">
+            </section>
+    </main>
+
+    <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+        <div class="lightbox-content">
+            <span id="close-btn" class="close">&times;</span>
+            <img id="lightbox-img" src="" alt="Full view">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>

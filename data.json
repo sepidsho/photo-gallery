@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "category": "nature",
+    "tags": ["flower", "white", "spring"],
+    "fullUrl": "./images/full/nature1.jpg",
+    "thumbUrl": "./images/thumb/nature1.jpg",
+    "alt": "White Flowers"
+  },
+  {
+    "id": 2,
+    "category": "nature",
+    "tags": ["sea", "water", "blue"],
+    "fullUrl": "./images/full/nature2.jpg",
+    "thumbUrl": "./images/thumb/nature2.jpg",
+    "alt": "Blue Sea"
+  },
+  {
+    "id": 3,
+    "category": "nature",
+    "tags": ["sunset", "red", "sky"],
+    "fullUrl": "./images/full/nature3.jpg",
+    "thumbUrl": "./images/thumb/nature3.jpg",
+    "alt": "Red Sunset"
+  },
+  {
+    "id": 4,
+    "category": "nature",
+    "tags": ["beach", "island", "vacation"],
+    "fullUrl": "./images/full/nature4.jpg",
+    "thumbUrl": "./images/thumb/nature4.jpg",
+    "alt": "Beautiful Beach"
+  },
+  {
+    "id": 5,
+    "category": "nature",
+    "tags": ["earth", "space", "planet"],
+    "fullUrl": "./images/full/nature5.jpg",
+    "thumbUrl": "./images/thumb/nature5.jpg",
+    "alt": "Planet Earth"
+  },
+  {
+    "id": 6,
+    "category": "cars",
+    "tags": ["forest", "offroad", "tree"],
+    "fullUrl": "./images/full/car1.jpg",
+    "thumbUrl": "./images/thumb/car1.jpg",
+    "alt": "Car in Forest"
+  },
+  {
+    "id": 7,
+    "category": "cars",
+    "tags": ["coast", "travel", "road"],
+    "fullUrl": "./images/full/car2.jpg",
+    "thumbUrl": "./images/thumb/car2.jpg",
+    "alt": "Car by the Sea"
+  },
+  {
+    "id": 8,
+    "category": "cars",
+    "tags": ["vintage", "classic", "old"],
+    "fullUrl": "./images/full/car3.jpg",
+    "thumbUrl": "./images/thumb/car3.jpg",
+    "alt": "Classic Car"
+  },
+  {
+    "id": 9,
+    "category": "cars",
+    "tags": ["baby", "funny", "drive"],
+    "fullUrl": "./images/full/car4.jpg",
+    "thumbUrl": "./images/thumb/car4.jpg",
+    "alt": "Baby Driver"
+  },
+  {
+    "id": 10,
+    "category": "cars",
+    "tags": ["sunset", "lake", "view"],
+    "fullUrl": "./images/full/car5.jpg",
+    "thumbUrl": "./images/thumb/car5.jpg",
+    "alt": "Car at Sunset"
+  },
+  {
+    "id": 11,
+    "category": "cars",
+    "tags": ["wheel", "sport", "tire"],
+    "fullUrl": "./images/full/car6.jpg",
+    "thumbUrl": "./images/thumb/car6.jpg",
+    "alt": "Sport Car Wheel"
+  },
+  {
+    "id": 12,
+    "category": "architecture",
+    "tags": ["house", "garden", "home"],
+    "fullUrl": "./images/full/arch1.jpg",
+    "thumbUrl": "./images/thumb/arch1.jpg",
+    "alt": "House with Garden"
+  },
+  {
+    "id": 13,
+    "category": "architecture",
+    "tags": ["interior", "design", "cozy"],
+    "fullUrl": "./images/full/arch2.jpg",
+    "thumbUrl": "./images/thumb/arch2.jpg",
+    "alt": "Interior Design"
+  },
+  {
+    "id": 14,
+    "category": "architecture",
+    "tags": ["roof", "pattern", "tiles"],
+    "fullUrl": "./images/full/arch3.jpg",
+    "thumbUrl": "./images/thumb/arch3.jpg",
+    "alt": "Roof Tiles"
+  },
+  {
+    "id": 15,
+    "category": "architecture",
+    "tags": ["mountain", "landscape", "house"],
+    "fullUrl": "./images/full/arch4.jpg",
+    "thumbUrl": "./images/thumb/arch4.jpg",
+    "alt": "Mountain House"
+  },
+  {
+    "id": 16,
+    "category": "architecture",
+    "tags": ["stone", "old", "history"],
+    "fullUrl": "./images/full/arch5.jpg",
+    "thumbUrl": "./images/thumb/arch5.jpg",
+    "alt": "Stone Building"
+  },
+  {
+    "id": 17,
+    "category": "architecture",
+    "tags": ["city", "night", "lights"],
+    "fullUrl": "./images/full/arch6.jpg",
+    "thumbUrl": "./images/thumb/arch6.jpg",
+    "alt": "City at Night"
+  },
+  {
+    "id": 18,
+    "category": "animals",
+    "tags": ["cat", "kitten", "cute"],
+    "fullUrl": "./images/full/animal1.jpg",
+    "thumbUrl": "./images/thumb/animal1.jpg",
+    "alt": "Cute Kittens"
+  },
+  {
+    "id": 19,
+    "category": "animals",
+    "tags": ["cat", "orange", "sitting"],
+    "fullUrl": "./images/full/animal2.jpg",
+    "thumbUrl": "./images/thumb/animal2.jpg",
+    "alt": "Orange Cat"
+  },
+  {
+    "id": 20,
+    "category": "animals",
+    "tags": ["cat", "white", "sleeping"],
+    "fullUrl": "./images/full/animal3.jpg",
+    "thumbUrl": "./images/thumb/animal3.jpg",
+    "alt": "Sleeping White Cat"
+  },
+  {
+    "id": 21,
+    "category": "animals",
+    "tags": ["cat", "sad", "eyes"],
+    "fullUrl": "./images/full/animal4.jpg",
+    "thumbUrl": "./images/thumb/animal4.jpg",
+    "alt": "Cute Cat Eyes"
+  },
+  {
+    "id": 22,
+    "category": "animals",
+    "tags": ["cat", "fluffy", "rest"],
+    "fullUrl": "./images/full/animal5.jpg",
+    "thumbUrl": "./images/thumb/animal5.jpg",
+    "alt": "Fluffy Cat"
+  },
+  {
+    "id": 23,
+    "category": "animals",
+    "tags": ["cat", "black", "play"],
+    "fullUrl": "./images/full/animal6.jpg",
+    "thumbUrl": "./images/thumb/animal6.jpg",
+    "alt": "Playful Cat"
+  }
+]
